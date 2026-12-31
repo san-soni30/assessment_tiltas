@@ -1,0 +1,107 @@
+body{
+   justify-content: center;
+   align-items: center;
+   
+}
+
+.container{
+   margin-left: 20px;
+   margin-right: 20px;
+   margin-top: 20px;
+   margin-bottom: 20px;
+
+    justify-content: center;
+   align-items: center;
+}
+
+.heading{
+  margin-bottom: 20px;
+  padding: 0;
+}
+
+.heading h2{
+   padding: 0;
+   align-items: center;
+   justify-content: center;
+    margin-left: 550px;
+
+}
+
+.heading p{
+   padding: 0;
+   align-items: center;
+   justify-content: center;
+    margin-left: 450px;
+
+}
+
+.card{
+   grid-template-columns: 1fr 1fr;
+   columns: 2;
+   margin-top: 10px;
+   padding: 1;
+
+}
+
+img{
+   padding: 0;
+   margin-top: 15px;
+   margin-bottom: 20px;
+}
+
+
+
+.card1{
+   background-color: rgb(203, 201, 201);
+   border: 0.5px;
+   border-radius: 4px;
+   padding: 20px;
+   margin-top: 4px;
+   margin-bottom: 15px;
+   
+}
+
+.c2{
+   background-color: rgb(203, 201, 201);
+   border: 0.5px;
+   border-radius: 4px;
+   padding: 20px;
+   margin-top: 15px;
+   margin-bottom: 20px;
+}
+
+.drop{
+   background-color: #111111;
+   width: 4%;
+   border: none;
+   border-radius: 25px;
+   justify-content: center;
+   align-items: center;
+   font-size: 25px; 
+   padding: 2px;
+   margin-left: 600px;
+   font-weight: bold;
+}
+
+.drop2{
+   background-color: #111111;
+   width: 2%;
+   border: none;
+   border-radius: 25px;
+   justify-content: center;
+   align-items: center;
+   font-size: 25px; 
+   padding: 2px;
+   margin-left: 1330px;
+   font-weight: bold;
+}
+
+.expand{
+   color:white;
+   margin-left: 5.5px;
+}
+
+.reduce{
+   color:white;
+   margin-left: 5.5px;
+}
